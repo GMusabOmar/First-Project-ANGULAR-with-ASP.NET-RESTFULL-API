@@ -1,0 +1,11 @@
+<h2>Items</h2>
+
+<input [(ngModel)]="newItem" placeholder="Enter item name" />
+<button (click)="add()">Add</button>
+
+<ul>
+  <li *ngFor="let i of items">
+    {{ i?.name }}
+    <button (click)="delete(i?.id!)">X</button>
+  </li>
+</ul>
